@@ -1,0 +1,145 @@
+{
+  "o11n Design Tokens": {
+    "typography": {
+      "font-families": {
+        "sans": {
+          "value": "Inter, IBM Plex Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif",
+          "type": "fontFamily",
+          "description": "Primary sans-serif font"
+        },
+        "mono": {
+          "value": "JetBrains Mono, Fira Code, SF Mono, Consolas, monospace",
+          "type": "fontFamily",
+          "description": "Monospace font for code and technical content"
+        }
+      },
+      "font-sizes": {
+        "display-2xl": { "value": "56", "type": "dimension", "description": "Page titles, hero" },
+        "display-xl": { "value": "48", "type": "dimension", "description": "Section headers" },
+        "display-lg": { "value": "40", "type": "dimension", "description": "Large emphasis" },
+        "h1": { "value": "32", "type": "dimension", "description": "Page title" },
+        "h2": { "value": "24", "type": "dimension", "description": "Section header" },
+        "h3": { "value": "20", "type": "dimension", "description": "Subsection header" },
+        "h4": { "value": "18", "type": "dimension", "description": "Component header" },
+        "body-lg": { "value": "16", "type": "dimension", "description": "Emphasized body" },
+        "body": { "value": "14", "type": "dimension", "description": "Default body text" },
+        "body-sm": { "value": "13", "type": "dimension", "description": "Compact body" },
+        "caption": { "value": "12", "type": "dimension", "description": "Caption, label" },
+        "overline": { "value": "11", "type": "dimension", "description": "Overline, category" },
+        "mono-lg": { "value": "14", "type": "dimension", "description": "Large code" },
+        "mono": { "value": "13", "type": "dimension", "description": "Default code" },
+        "mono-sm": { "value": "12", "type": "dimension", "description": "Small code" }
+      },
+      "font-weights": {
+        "regular": { "value": "400", "type": "number", "description": "Body text, default" },
+        "medium": { "value": "500", "type": "number", "description": "Emphasized body" },
+        "semibold": { "value": "600", "type": "number", "description": "Headings, buttons" },
+        "bold": { "value": "700", "type": "number", "description": "Strong emphasis" }
+      },
+      "line-heights": {
+        "tight": { "value": "1.1", "type": "number", "description": "Display text" },
+        "snug": { "value": "1.25", "type": "number", "description": "Headings" },
+        "normal": { "value": "1.5", "type": "number", "description": "Body text" },
+        "relaxed": { "value": "1.75", "type": "number", "description": "Long-form content" }
+      },
+      "letter-spacing": {
+        "tight": { "value": "-2%", "type": "number", "description": "Large display text" },
+        "normal": { "value": "0", "type": "number", "description": "Default" },
+        "wide": { "value": "5%", "type": "number", "description": "Overline, small caps" }
+      },
+      "text-styles": {
+        "h1": {
+          "value": {
+            "font-family": "{font-families.sans}",
+            "font-size": "{font-sizes.h1}",
+            "font-weight": "{font-weights.semibold}",
+            "line-height": "{line-heights.snug}",
+            "letter-spacing": "{letter-spacing.normal}"
+          },
+          "type": "typography"
+        },
+        "h2": {
+          "value": {
+            "font-family": "{font-families.sans}",
+            "font-size": "{font-sizes.h2}",
+            "font-weight": "{font-weights.semibold}",
+            "line-height": "{line-heights.snug}",
+            "letter-spacing": "{letter-spacing.normal}"
+          },
+          "type": "typography"
+        },
+        "h3": {
+          "value": {
+            "font-family": "{font-families.sans}",
+            "font-size": "{font-sizes.h3}",
+            "font-weight": "{font-weights.semibold}",
+            "line-height": "{line-heights.snug}",
+            "letter-spacing": "{letter-spacing.normal}"
+          },
+          "type": "typography"
+        },
+        "h4": {
+          "value": {
+            "font-family": "{font-families.sans}",
+            "font-size": "{font-sizes.h4}",
+            "font-weight": "{font-weights.semibold}",
+            "line-height": "{line-heights.snug}",
+            "letter-spacing": "{letter-spacing.normal}"
+          },
+          "type": "typography"
+        },
+        "body": {
+          "value": {
+            "font-family": "{font-families.sans}",
+            "font-size": "{font-sizes.body}",
+            "font-weight": "{font-weights.regular}",
+            "line-height": "{line-heights.normal}",
+            "letter-spacing": "{letter-spacing.normal}"
+          },
+          "type": "typography"
+        },
+        "body-lg": {
+          "value": {
+            "font-family": "{font-families.sans}",
+            "font-size": "{font-sizes.body-lg}",
+            "font-weight": "{font-weights.regular}",
+            "line-height": "{line-heights.normal}",
+            "letter-spacing": "{letter-spacing.normal}"
+          },
+          "type": "typography"
+        },
+        "caption": {
+          "value": {
+            "font-family": "{font-families.sans}",
+            "font-size": "{font-sizes.caption}",
+            "font-weight": "{font-weights.regular}",
+            "line-height": "{line-heights.normal}",
+            "letter-spacing": "{letter-spacing.normal}"
+          },
+          "type": "typography"
+        },
+        "overline": {
+          "value": {
+            "font-family": "{font-families.sans}",
+            "font-size": "{font-sizes.overline}",
+            "font-weight": "{font-weights.semibold}",
+            "line-height": "{line-heights.normal}",
+            "letter-spacing": "{letter-spacing.wide}",
+            "text-transform": "uppercase"
+          },
+          "type": "typography"
+        },
+        "mono": {
+          "value": {
+            "font-family": "{font-families.mono}",
+            "font-size": "{font-sizes.mono}",
+            "font-weight": "{font-weights.regular}",
+            "line-height": "{line-heights.normal}",
+            "letter-spacing": "{letter-spacing.normal}"
+          },
+          "type": "typography"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "o11n Design Tokens": {
+    "colors": {
+      "orange": {
+        "50": { "value": "#FFF4E5", "type": "color", "description": "Subtle backgrounds" },
+        "100": { "value": "#FFE0B2", "type": "color", "description": "Hover states (light)" },
+        "200": { "value": "#FFCC80", "type": "color", "description": "Active states (light)" },
+        "300": { "value": "#FFB74D", "type": "color", "description": "Disabled backgrounds" },
+        "400": { "value": "#FFA726", "type": "color", "description": "Secondary accents" },
+        "500": { "value": "#FF9800", "type": "color", "description": "Primary actions (default)" },
+        "600": { "value": "#FB8C00", "type": "color", "description": "Primary actions (hover)" },
+        "700": { "value": "#F57C00", "type": "color", "description": "Primary actions (active)" },
+        "800": { "value": "#EF6C00", "type": "color", "description": "Pressed state" },
+        "900": { "value": "#E65100", "type": "color", "description": "Strong accents" }
+      },
+      "olive": {
+        "50": { "value": "#E8F0E8", "type": "color", "description": "Subtle success backgrounds" },
+        "100": { "value": "#C5D6C5", "type": "color", "description": "Success hover states" },
+        "200": { "value": "#A3BCA3", "type": "color", "description": "Success active states" },
+        "300": { "value": "#81A281", "type": "color", "description": "Success disabled states" },
+        "400": { "value": "#6B8E6B", "type": "color", "description": "Selected containers" },
+        "500": { "value": "#557A55", "type": "color", "description": "Success states" },
+        "600": { "value": "#446744", "type": "color", "description": "Success hover" },
+        "700": { "value": "#385638", "type": "color", "description": "Success active" },
+        "800": { "value": "#2B422B", "type": "color", "description": "Dark success" },
+        "900": { "value": "#1E2D1E", "type": "color", "description": "Deep success backgrounds" }
+      },
+      "bg": {
+        "primary": { "value": "#0A0A0A", "type": "color", "description": "Primary app background" },
+        "elevated": { "value": "#141414", "type": "color", "description": "Panels, cards" },
+        "elevated-2": { "value": "#1C1C1C", "type": "color", "description": "Nested panels" },
+        "hover": { "value": "#222222", "type": "color", "description": "Hover states on backgrounds" },
+        "active": { "value": "#2A2A2A", "type": "color", "description": "Active/pressed backgrounds" },
+        "disabled": { "value": "#0A0A0A", "alpha": 0.6, "type": "color", "description": "Disabled backgrounds" },
+        "overlay": { "value": "#0A0A0A", "alpha": 0.85, "type": "color", "description": "Modal/dialog overlays" }
+      },
+      "border": {
+        "subtle": { "value": "#2A2A2A", "type": "color", "description": "Dividers, subtle borders" },
+        "default": { "value": "#3A3A3A", "type": "color", "description": "Input borders, card borders" },
+        "strong": { "value": "#4A4A4A", "type": "color", "description": "Emphasized borders" },
+        "focus": { "value": "#FF9800", "type": "color", "description": "Focus states (orange)" },
+        "error": { "value": "#E57373", "type": "color", "description": "Error states" },
+        "success": { "value": "#557A55", "type": "color", "description": "Success states" }
+      },
+      "text": {
+        "primary": { "value": "#E8E8E8", "type": "color", "description": "Body text, headings" },
+        "secondary": { "value": "#A0A0A0", "type": "color", "description": "Secondary labels" },
+        "muted": { "value": "#6A6A6A", "type": "color", "description": "Placeholder, disabled" },
+        "inverse": { "value": "#0A0A0A", "type": "color", "description": "Text on orange" }
+      },
+      "semantic": {
+        "success": {
+          "bg": { "value": "#1E2D1E", "type": "color", "description": "Success message backgrounds" },
+          "border": { "value": "#385638", "type": "color", "description": "Success borders" },
+          "text": { "value": "#81A281", "type": "color", "description": "Success text" }
+        },
+        "error": {
+          "bg": { "value": "#2D1E1E", "type": "color", "description": "Error message backgrounds" },
+          "border": { "value": "#C62828", "type": "color", "description": "Error borders" },
+          "text": { "value": "#E57373", "type": "color", "description": "Error text" }
+        },
+        "warning": {
+          "bg": { "value": "#2D2A1E", "type": "color", "description": "Warning message backgrounds" },
+          "border": { "value": "#F57C00", "type": "color", "description": "Warning borders" },
+          "text": { "value": "#FFB74D", "type": "color", "description": "Warning text" }
+        },
+        "info": {
+          "bg": { "value": "#1E252D", "type": "color", "description": "Info message backgrounds" },
+          "border": { "value": "#1976D2", "type": "color", "description": "Info borders" },
+          "text": { "value": "#64B5F6", "type": "color", "description": "Info text" }
+        }
+      }
+    }
+  }
+}
